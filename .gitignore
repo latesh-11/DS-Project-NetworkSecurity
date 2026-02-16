@@ -1,0 +1,5 @@
+/venv
+Artifacts
+.vscode
+logs
+__pycache__
