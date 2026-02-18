@@ -3,3 +3,4 @@ Artifacts
 .vscode
 logs
 __pycache__
+final_model
